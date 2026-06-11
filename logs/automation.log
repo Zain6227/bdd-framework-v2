@@ -1365,3 +1365,63 @@ Caused by: java.net.UnknownHostException: msedgedriver.azureedge.net
 2026-06-10 20:43:11 INFO  BaseTest - Closing Browser
 2026-06-10 20:43:11 INFO  DriverFactory - Closing Browser
 2026-06-10 20:43:12 INFO  DriverFactory - Browser Closed
+2026-06-11 10:30:38 INFO  BaseTest - Launching Browser
+2026-06-11 10:30:38 INFO  DriverFactory - Thread : 3
+2026-06-11 10:30:38 INFO  DriverFactory - Setting up ChromeDriver
+2026-06-11 10:30:44 INFO  WebDriverManager - Using chromedriver 149.0.7827.55 (resolved driver for Chrome 149)
+2026-06-11 10:30:44 INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\zain.ul.abedin\.cache\selenium\chromedriver\win64\149.0.7827.55\chromedriver.exe
+2026-06-11 10:30:44 INFO  DriverFactory - Launching Chrome Browser
+2026-06-11 10:31:06 INFO  DriverFactory - Browser launched successfully
+2026-06-11 10:31:06 INFO  ExtentListener - Starting Test: verifyLogin
+2026-06-11 10:31:09 INFO  LoginPage - Entering username
+2026-06-11 10:31:10 INFO  LoginPage - Entering password
+2026-06-11 10:31:10 INFO  LoginPage - Clicking submit button
+2026-06-11 10:31:11 INFO  ExtentListener - Test Passed: verifyLogin
+2026-06-11 10:31:11 INFO  BaseTest - Closing Browser
+2026-06-11 10:31:11 INFO  DriverFactory - Closing Browser
+2026-06-11 10:31:12 INFO  DriverFactory - Browser Closed
+2026-06-11 10:31:12 INFO  BaseTest - Launching Browser
+2026-06-11 10:31:12 INFO  DriverFactory - Thread : 3
+2026-06-11 10:31:12 INFO  DriverFactory - Setting up ChromeDriver
+2026-06-11 10:31:12 INFO  WebDriverManager - Using chromedriver 149.0.7827.55 (resolved driver for Chrome 149)
+2026-06-11 10:31:12 INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\zain.ul.abedin\.cache\selenium\chromedriver\win64\149.0.7827.55\chromedriver.exe
+2026-06-11 10:31:12 INFO  DriverFactory - Launching Chrome Browser
+2026-06-11 10:31:25 INFO  DriverFactory - Browser launched successfully
+2026-06-11 10:31:25 INFO  ExtentListener - Starting Test: verifyLogin
+2026-06-11 10:31:30 INFO  LoginPage - Entering username
+2026-06-11 10:31:30 INFO  LoginPage - Entering password
+2026-06-11 10:31:30 INFO  LoginPage - Clicking submit button
+2026-06-11 10:31:31 INFO  ExtentListener - Test Passed: verifyLogin
+2026-06-11 10:31:31 INFO  BaseTest - Closing Browser
+2026-06-11 10:31:31 INFO  DriverFactory - Closing Browser
+2026-06-11 10:31:31 INFO  DriverFactory - Browser Closed
+2026-06-11 10:31:31 INFO  BaseTest - Launching Browser
+2026-06-11 10:31:31 INFO  DriverFactory - Thread : 3
+2026-06-11 10:31:31 INFO  DriverFactory - Setting up ChromeDriver
+2026-06-11 10:31:31 INFO  WebDriverManager - Using chromedriver 149.0.7827.55 (resolved driver for Chrome 149)
+2026-06-11 10:31:31 INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\zain.ul.abedin\.cache\selenium\chromedriver\win64\149.0.7827.55\chromedriver.exe
+2026-06-11 10:31:31 INFO  DriverFactory - Launching Chrome Browser
+2026-06-11 10:31:44 INFO  DriverFactory - Browser launched successfully
+2026-06-11 10:31:44 INFO  ExtentListener - Starting Test: verifyLogin
+2026-06-11 10:31:54 INFO  LoginPage - Entering username
+2026-06-11 10:31:54 INFO  LoginPage - Entering password
+2026-06-11 10:31:54 INFO  LoginPage - Clicking submit button
+2026-06-11 10:31:54 INFO  ExtentListener - Test Passed: verifyLogin
+2026-06-11 10:31:54 INFO  BaseTest - Closing Browser
+2026-06-11 10:31:54 INFO  DriverFactory - Closing Browser
+2026-06-11 10:31:55 INFO  DriverFactory - Browser Closed
+2026-06-11 10:31:55 INFO  BaseTest - Launching Browser
+2026-06-11 10:31:55 INFO  DriverFactory - Thread : 3
+2026-06-11 10:31:55 INFO  DriverFactory - Setting up ChromeDriver
+2026-06-11 10:31:55 INFO  WebDriverManager - Using chromedriver 149.0.7827.55 (resolved driver for Chrome 149)
+2026-06-11 10:31:55 INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\zain.ul.abedin\.cache\selenium\chromedriver\win64\149.0.7827.55\chromedriver.exe
+2026-06-11 10:31:55 INFO  DriverFactory - Launching Chrome Browser
+2026-06-11 10:32:07 INFO  DriverFactory - Browser launched successfully
+2026-06-11 10:32:07 INFO  ExtentListener - Starting Test: verifyLogin
+2026-06-11 10:32:11 INFO  LoginPage - Entering username
+2026-06-11 10:32:12 INFO  LoginPage - Entering password
+2026-06-11 10:32:12 INFO  LoginPage - Clicking submit button
+2026-06-11 10:32:12 INFO  ExtentListener - Test Passed: verifyLogin
+2026-06-11 10:32:12 INFO  BaseTest - Closing Browser
+2026-06-11 10:32:12 INFO  DriverFactory - Closing Browser
+2026-06-11 10:32:13 INFO  DriverFactory - Browser Closed

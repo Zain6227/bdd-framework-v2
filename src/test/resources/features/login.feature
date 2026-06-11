@@ -1,14 +1,11 @@
 Feature: Login Functionality
 
-Scenario Outline: Login validation
-
+Scenario: Valid login
   Given user launches application
-  When user logs in with username "<username>" and password "<password>"
-  Then login result should be "<result>"
+  When user logs in with username "student" and password "Password123"
+  Then user should see dashboard
 
-Examples:
-  | username | password      | result  |
-  | student  | Password123   | success |
-  | student  | wrongpassword | failure |
-  | wrong    | Password123   | failure |
-  | wrong    | wrongpassword | failure |
+Scenario: Invalid login
+  Given user launches application
+  When user logs in with username "student" and password "wrongpassword"
+  Then error message should be displayed

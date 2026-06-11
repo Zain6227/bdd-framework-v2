@@ -80,7 +80,8 @@ public final class DriverFactory {
         getDriver().manage().window().maximize();
 
         logger.info("Browser launched successfully");
-
+System.out.println("Thread ID: " + Thread.currentThread().getId());
+System.out.println("Driver hash: " + DriverFactory.getDriver());
         return getDriver();
     }
 
