@@ -11,6 +11,7 @@ public class BaseTest {
     private static final Logger logger =
             LoggerUtils.getLogger(BaseTest.class);
 
+            //ok
     protected WebDriver driver;
 
     public void setup() {
